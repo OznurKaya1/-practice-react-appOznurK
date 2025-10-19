@@ -1,0 +1,25 @@
+body{
+  background-color: black;
+}
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  gap:30px;
+  margin:0 auto;
+  max-width: 400px;
+}
+.profile-card{
+  display:flex;
+  flex-direction:column;
+  gap: 4px;
+  padding: 10px 15px;
+  border-radius:  8px;
+  background-color: bisque;
+  margin: 0;
+  line-height: 1;
+}
+
+.profile-card p {
+  margin: 0;              
+  line-height: 1.2;       
+}
